@@ -1,0 +1,21 @@
+{
+  "name": "converter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Ubah gambar jadi teks (OCR) langsung di browser.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}
